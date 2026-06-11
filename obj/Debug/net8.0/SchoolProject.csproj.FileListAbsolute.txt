@@ -1,0 +1,14 @@
+D:\Visual Studio Projects\SchoolProject\bin\Debug\net8.0\SchoolProject.exe
+D:\Visual Studio Projects\SchoolProject\bin\Debug\net8.0\SchoolProject.deps.json
+D:\Visual Studio Projects\SchoolProject\bin\Debug\net8.0\SchoolProject.runtimeconfig.json
+D:\Visual Studio Projects\SchoolProject\bin\Debug\net8.0\SchoolProject.dll
+D:\Visual Studio Projects\SchoolProject\bin\Debug\net8.0\SchoolProject.pdb
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfoInputs.cache
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.AssemblyInfo.cs
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.csproj.CoreCompileInputs.cache
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.dll
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\refint\SchoolProject.dll
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.pdb
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.genruntimeconfig.cache
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\ref\SchoolProject.dll
