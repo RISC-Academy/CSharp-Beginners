@@ -12,3 +12,4 @@ D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\refint\SchoolProject.dl
 D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.pdb
 D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.genruntimeconfig.cache
 D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\ref\SchoolProject.dll
+D:\Visual Studio Projects\SchoolProject\obj\Debug\net8.0\SchoolProject.sourcelink.json

@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio Projects\\SchoolProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\devplayground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\devplayground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\baza podataka - hotel menadzment\\hotelmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:baza podataka - hotel menadzment\\hotelmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\unlockdogs - if else - switch case\\unlockdogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:unlockdogs - if else - switch case\\unlockdogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\switchcase - mini dnevnik aktivnosti\\switchuslov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:switchcase - mini dnevnik aktivnosti\\switchuslov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\mini kalkulator\\minikalkulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:mini kalkulator\\minikalkulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\operatori - artikli\\operatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:operatori - artikli\\operatori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\schoolproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:schoolproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SwitchUslov.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
+              "RelativeDocumentMoniker": "SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
+              "RelativeToolTip": "SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T12:20:02.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DevPlayground.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\DevPlayground.cs",
+              "RelativeDocumentMoniker": "TestCodes\\DevPlayground.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\DevPlayground.cs",
+              "RelativeToolTip": "TestCodes\\DevPlayground.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:00:08.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnlockDogs.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
+              "RelativeDocumentMoniker": "UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
+              "RelativeToolTip": "UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T12:20:07.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HotelManagement.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\Baza Podataka - Hotel Menadzment\\HotelManagement.cs",
+              "RelativeDocumentMoniker": "Baza Podataka - Hotel Menadzment\\HotelManagement.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\Baza Podataka - Hotel Menadzment\\HotelManagement.cs",
+              "RelativeToolTip": "Baza Podataka - Hotel Menadzment\\HotelManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:38:49.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MiniKalkulator.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\Mini Kalkulator\\MiniKalkulator.cs",
+              "RelativeDocumentMoniker": "Mini Kalkulator\\MiniKalkulator.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\Mini Kalkulator\\MiniKalkulator.cs",
+              "RelativeToolTip": "Mini Kalkulator\\MiniKalkulator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T17:36:38.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Operatori.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\Operatori - Artikli\\Operatori.cs",
+              "RelativeDocumentMoniker": "Operatori - Artikli\\Operatori.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\Operatori - Artikli\\Operatori.cs",
+              "RelativeToolTip": "Operatori - Artikli\\Operatori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T07:38:09.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SchoolProject",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\SchoolProject.csproj",
+              "RelativeDocumentMoniker": "SchoolProject.csproj",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\SchoolProject.csproj",
+              "RelativeToolTip": "SchoolProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-16T07:46:47.565Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
