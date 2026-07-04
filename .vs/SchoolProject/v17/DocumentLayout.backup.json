@@ -3,28 +3,24 @@
   "WorkspaceRootPath": "D:\\Visual Studio Projects\\SchoolProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\forloop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:forloop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\mini bioskop\\konstruktor_minibioskop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:mini bioskop\\konstruktor_minibioskop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\unlockdogs - if else - switch case\\unlockdogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:unlockdogs - if else - switch case\\unlockdogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\demcov-code-playground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\demcov-code-playground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\metodeiparametri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\metodeiparametri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\nizovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\nizovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\minikalkulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:minikalkulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\oop - vezbe\\konstruktori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:oop - vezbe\\konstruktori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\devplayground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\devplayground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\switchcase - mini dnevnik aktivnosti\\switchuslov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:switchcase - mini dnevnik aktivnosti\\switchuslov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\oop - vezbe\\nasledjivanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:oop - vezbe\\nasledjivanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,84 +30,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MiniKalkulator.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\MiniKalkulator.cs",
-              "RelativeDocumentMoniker": "MiniKalkulator.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\MiniKalkulator.cs",
-              "RelativeToolTip": "MiniKalkulator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:36:38.679Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ForLoop.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\ForLoop.cs",
-              "RelativeDocumentMoniker": "ForLoop.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\ForLoop.cs",
-              "RelativeToolTip": "ForLoop.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Title": "Konstruktor_MiniBioskop.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\Mini Bioskop\\Konstruktor_MiniBioskop.cs",
+              "RelativeDocumentMoniker": "Mini Bioskop\\Konstruktor_MiniBioskop.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\Mini Bioskop\\Konstruktor_MiniBioskop.cs",
+              "RelativeToolTip": "Mini Bioskop\\Konstruktor_MiniBioskop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T17:26:19.755Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "SwitchUslov.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
-              "RelativeDocumentMoniker": "SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
-              "RelativeToolTip": "SwitchCase - Mini Dnevnik aktivnosti\\SwitchUslov.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T12:20:02.363Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UnlockDogs.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
-              "RelativeDocumentMoniker": "UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
-              "RelativeToolTip": "UnlockDogs - If Else - Switch Case\\UnlockDogs.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-11T12:20:07.201Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MetodeiParametri.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\MetodeiParametri.cs",
-              "RelativeDocumentMoniker": "TestCodes\\MetodeiParametri.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\MetodeiParametri.cs",
-              "RelativeToolTip": "TestCodes\\MetodeiParametri.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T17:22:21.757Z",
+              "WhenOpened": "2026-06-30T10:39:26.756Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "DevPlayground.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\DevPlayground.cs",
-              "RelativeDocumentMoniker": "TestCodes\\DevPlayground.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\DevPlayground.cs",
-              "RelativeToolTip": "TestCodes\\DevPlayground.cs",
+              "Title": "Nasledjivanje.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Nasledjivanje.cs",
+              "RelativeDocumentMoniker": "OOP - Vezbe\\Nasledjivanje.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Nasledjivanje.cs",
+              "RelativeToolTip": "OOP - Vezbe\\Nasledjivanje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T22:49:22.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Demcov-Code-Playground.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Demcov-Code-Playground.cs",
+              "RelativeDocumentMoniker": "TestCodes\\Demcov-Code-Playground.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Demcov-Code-Playground.cs",
+              "RelativeToolTip": "TestCodes\\Demcov-Code-Playground.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T22:46:31.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Konstruktori.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Konstruktori.cs",
+              "RelativeDocumentMoniker": "OOP - Vezbe\\Konstruktori.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Konstruktori.cs",
+              "RelativeToolTip": "OOP - Vezbe\\Konstruktori.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T22:49:17.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Nizovi.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Nizovi.cs",
+              "RelativeDocumentMoniker": "TestCodes\\Nizovi.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Nizovi.cs",
+              "RelativeToolTip": "TestCodes\\Nizovi.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-13T09:00:08.096Z",
+              "WhenOpened": "2026-07-04T22:48:17.444Z",
               "EditorCaption": ""
             }
           ]

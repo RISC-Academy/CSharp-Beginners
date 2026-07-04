@@ -3,7 +3,7 @@
 
 //namespace SchoolProject.Prodavnica
 //{
-//    class MiniShop
+//    public class MiniShop
 //    {
 //        int mleko;
 //        int jaje;
@@ -25,14 +25,16 @@
 //            {
 //                // Kupac nema sredstava za kupovinu najmanje jednog artikla
 //                Console.WriteLine("Nedovoljno sredstava na racunu");
-//            } else if (raspolozivaSredstva >= cenaJaje) {
+//            }
+//            else if (raspolozivaSredstva >= cenaJaje)
+//            {
 //                // Kupac ima sredstava za kupovinu najmanje jednog artikla
 //                Console.WriteLine("Izaberite proivod koji zelite kupiti \n");
 //                Console.WriteLine("1. Mleko, 2. Jaje, 3. Jabuke, 4. Sapun");
 
 //                double odabraniArtikal = Convert.ToDouble(Console.ReadLine());
 
-//                if (odabraniArtikal == 1) 
+//                if (odabraniArtikal == 1)
 //                {
 //                    // Kupili ste mleko i potrosili ? novca
 //                    raspolozivaSredstva -= cenaMleka;
