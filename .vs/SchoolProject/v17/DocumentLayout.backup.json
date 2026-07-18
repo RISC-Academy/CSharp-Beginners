@@ -3,24 +3,12 @@
   "WorkspaceRootPath": "D:\\Visual Studio Projects\\SchoolProject\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\mini bioskop\\konstruktor_minibioskop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:mini bioskop\\konstruktor_minibioskop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\oop - vezbe\\inventarigre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:oop - vezbe\\inventarigre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\demcov-code-playground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\demcov-code-playground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\nizovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\nizovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\oop - vezbe\\konstruktori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:oop - vezbe\\konstruktori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\oop - vezbe\\nasledjivanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:oop - vezbe\\nasledjivanje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|d:\\visual studio projects\\schoolproject\\testcodes\\code-playground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{920AF6F5-8AD0-4E27-A396-0E0B810712C7}|SchoolProject.csproj|solutionrelative:testcodes\\code-playground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -35,66 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Konstruktor_MiniBioskop.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\Mini Bioskop\\Konstruktor_MiniBioskop.cs",
-              "RelativeDocumentMoniker": "Mini Bioskop\\Konstruktor_MiniBioskop.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\Mini Bioskop\\Konstruktor_MiniBioskop.cs",
-              "RelativeToolTip": "Mini Bioskop\\Konstruktor_MiniBioskop.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Title": "InventarIgre.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\InventarIgre.cs",
+              "RelativeDocumentMoniker": "OOP - Vezbe\\InventarIgre.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\InventarIgre.cs",
+              "RelativeToolTip": "OOP - Vezbe\\InventarIgre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-30T10:39:26.756Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Nasledjivanje.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Nasledjivanje.cs",
-              "RelativeDocumentMoniker": "OOP - Vezbe\\Nasledjivanje.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Nasledjivanje.cs",
-              "RelativeToolTip": "OOP - Vezbe\\Nasledjivanje.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-04T22:49:22.749Z",
+              "WhenOpened": "2026-07-17T15:49:57.309Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Demcov-Code-Playground.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Demcov-Code-Playground.cs",
-              "RelativeDocumentMoniker": "TestCodes\\Demcov-Code-Playground.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Demcov-Code-Playground.cs",
-              "RelativeToolTip": "TestCodes\\Demcov-Code-Playground.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-04T22:46:31.459Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Konstruktori.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Konstruktori.cs",
-              "RelativeDocumentMoniker": "OOP - Vezbe\\Konstruktori.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\OOP - Vezbe\\Konstruktori.cs",
-              "RelativeToolTip": "OOP - Vezbe\\Konstruktori.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-04T22:49:17.565Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Nizovi.cs",
-              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Nizovi.cs",
-              "RelativeDocumentMoniker": "TestCodes\\Nizovi.cs",
-              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Nizovi.cs",
-              "RelativeToolTip": "TestCodes\\Nizovi.cs",
+              "Title": "Code-Playground.cs",
+              "DocumentMoniker": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Code-Playground.cs",
+              "RelativeDocumentMoniker": "TestCodes\\Code-Playground.cs",
+              "ToolTip": "D:\\Visual Studio Projects\\SchoolProject\\TestCodes\\Code-Playground.cs",
+              "RelativeToolTip": "TestCodes\\Code-Playground.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-04T22:48:17.444Z",
+              "WhenOpened": "2026-07-17T12:59:34.692Z",
               "EditorCaption": ""
             }
           ]

@@ -23,7 +23,7 @@
 //            {
 //                for (int carsKol = 0; carsKol <= 1; carsKol++)
 
-//                Console.Write(CarBrands[carsRed, carsKol]);
+//                    Console.Write(CarBrands[carsRed, carsKol]);
 //            }
 //            Console.WriteLine();
 //        }
@@ -39,22 +39,22 @@
 
 //        //        Console.WriteLine();
 
-//                // For Loop Example
-//                //    for (int i = 0; i <= 10; i++)
-//                //    {
-//                //        Console.WriteLine("Iteracija kroz For petlju = " + i);
+//        // For Loop Example
+//        //    for (int i = 0; i <= 10; i++)
+//        //    {
+//        //        Console.WriteLine("Iteracija kroz For petlju = " + i);
 
-//                //        while (i == 4)
-//                //        {
-//                //            //
-//                //            Console.WriteLine("Broj je 5");
-//                //            break;
-//                //        }
+//        //        while (i == 4)
+//        //        {
+//        //            //
+//        //            Console.WriteLine("Broj je 5");
+//        //            break;
+//        //        }
 
-//                //        Console.Write("");
-//                //    }
-//                //}
-        
+//        //        Console.Write("");
+//        //    }
+//        //}
+
 //        public static void Main(string[] args)
 //        {
 //            VezbaForLoop forLoop = new VezbaForLoop();
